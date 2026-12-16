@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-16",
   "as_of_tz": "UTC+08:00",
-  "as_of_utc": "2026-12-15T20:16:36.777Z",
+  "as_of_utc": "2026-12-16T12:19:31.892Z",
   "note": "全部为无鉴权 GET；本工具不发送任何对话请求，因此不评估模型保真度。",
   "results": [
     {
       "name": "OpenCSG",
       "url": "https://ai.space.opencsg.com/v1/models",
-      "ms": 1436,
+      "ms": 1990,
       "level": "YES",
       "verdict": "18/20 条公布价格（90%） · 带显式币种字段 · 含缓存价 · 含上游仓库标识",
       "total": 20,
@@ -17,39 +17,39 @@
       "hasPricing": 18,
       "cache": 13,
       "currency": 18,
-      "upstream": 17,
+      "upstream": 16,
       "pricedButUnparsed": 0,
       "unrecognizedKeys": []
     },
     {
       "name": "OpenRouter",
       "url": "https://openrouter.ai/api/v1/models",
-      "ms": 120,
+      "ms": 76,
       "level": "YES",
-      "verdict": "470/470 条公布价格（100%） · 含缓存价 · 含上游仓库标识",
-      "total": 470,
+      "verdict": "473/473 条公布价格（100%） · 含缓存价 · 含上游仓库标识",
+      "total": 473,
       "listShape": false,
-      "inputPriced": 470,
-      "anyPriced": 470,
-      "hasPricing": 470,
-      "cache": 342,
+      "inputPriced": 473,
+      "anyPriced": 473,
+      "hasPricing": 473,
+      "cache": 344,
       "currency": 0,
-      "upstream": 470,
+      "upstream": 473,
       "pricedButUnparsed": 0,
       "unrecognizedKeys": []
     },
     {
       "name": "Vercel AI Gateway",
       "url": "https://ai-gateway.vercel.sh/v1/models",
-      "ms": 245,
+      "ms": 106,
       "level": "YES",
-      "verdict": "527/541 条公布价格（97%） · 含缓存价 · 注：73 条的价格键不在词表内（video_duration_pricing, image, image_dimension_quality_pricing…）——它们计入\"公布价格\"列，但我没解析出数值",
-      "total": 541,
+      "verdict": "528/542 条公布价格（97%） · 含缓存价 · 注：73 条的价格键不在词表内（video_duration_pricing, image, image_dimension_quality_pricing…）——它们计入\"公布价格\"列，但我没解析出数值",
+      "total": 542,
       "listShape": true,
       "inputPriced": 0,
-      "anyPriced": 454,
-      "hasPricing": 527,
-      "cache": 284,
+      "anyPriced": 455,
+      "hasPricing": 528,
+      "cache": 285,
       "currency": 0,
       "upstream": 0,
       "pricedButUnparsed": 73,
@@ -68,10 +68,10 @@
     {
       "name": "NVIDIA NIM",
       "url": "https://integrate.api.nvidia.com/v1/models",
-      "ms": 125,
+      "ms": 96,
       "level": "NO",
       "verdict": "免登录清单里没有任何价格字段",
-      "total": 34,
+      "total": 33,
       "listShape": true,
       "inputPriced": 0,
       "anyPriced": 0,
@@ -85,49 +85,49 @@
     {
       "name": "OpenAI",
       "url": "https://api.openai.com/v1/models",
-      "ms": 90,
+      "ms": 113,
       "level": "AUTH",
       "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
     },
     {
       "name": "DeepSeek",
       "url": "https://api.deepseek.com/models",
-      "ms": 407,
+      "ms": 431,
       "level": "AUTH",
       "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
     },
     {
       "name": "SiliconFlow 硅基流动",
       "url": "https://api.siliconflow.cn/v1/models",
-      "ms": 1017,
+      "ms": 1188,
       "level": "AUTH",
       "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
     },
     {
       "name": "Alibaba DashScope 百炼",
       "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/models",
-      "ms": 804,
+      "ms": 1744,
       "level": "AUTH",
       "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
     },
     {
       "name": "Volcengine Ark 火山方舟",
       "url": "https://ark.cn-beijing.volces.com/api/v3/models",
-      "ms": 691,
-      "level": "AUTH",
-      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+      "ms": 253,
+      "level": "ERR",
+      "verdict": "不可判：fetch failed"
     },
     {
       "name": "Zhipu 智谱",
       "url": "https://open.bigmodel.cn/api/paas/v4/models",
-      "ms": 592,
+      "ms": 669,
       "level": "AUTH",
       "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
     },
     {
       "name": "MiniMax",
       "url": "https://api.minimax.chat/v1/models",
-      "ms": 933,
+      "ms": 1056,
       "level": "AUTH",
       "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
     }

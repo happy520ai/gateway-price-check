@@ -1,0 +1,136 @@
+{
+  "as_of": "2026-12-25",
+  "as_of_tz": "UTC+08:00",
+  "as_of_utc": "2026-12-25T07:38:20.193Z",
+  "note": "全部为无鉴权 GET；本工具不发送任何对话请求，因此不评估模型保真度。",
+  "results": [
+    {
+      "name": "OpenCSG",
+      "url": "https://ai.space.opencsg.com/v1/models",
+      "ms": 1599,
+      "level": "YES",
+      "verdict": "24/26 条公布价格（92%） · 带显式币种字段 · 含缓存价 · 含上游仓库标识",
+      "total": 26,
+      "listShape": true,
+      "inputPriced": 20,
+      "anyPriced": 24,
+      "hasPricing": 24,
+      "cache": 16,
+      "currency": 24,
+      "upstream": 17,
+      "pricedButUnparsed": 0,
+      "unrecognizedKeys": []
+    },
+    {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/api/v1/models",
+      "ms": 165,
+      "level": "YES",
+      "verdict": "489/489 条公布价格（100%） · 含缓存价 · 含上游仓库标识",
+      "total": 489,
+      "listShape": false,
+      "inputPriced": 489,
+      "anyPriced": 489,
+      "hasPricing": 489,
+      "cache": 360,
+      "currency": 0,
+      "upstream": 489,
+      "pricedButUnparsed": 0,
+      "unrecognizedKeys": []
+    },
+    {
+      "name": "Vercel AI Gateway",
+      "url": "https://ai-gateway.vercel.sh/v1/models",
+      "ms": 184,
+      "level": "YES",
+      "verdict": "553/573 条公布价格（97%） · 含缓存价 · 注：81 条的价格键不在词表内（video_duration_pricing, image, image_dimension_quality_pricing…）——它们计入\"公布价格\"列，但我没解析出数值",
+      "total": 573,
+      "listShape": true,
+      "inputPriced": 0,
+      "anyPriced": 472,
+      "hasPricing": 553,
+      "cache": 295,
+      "currency": 0,
+      "upstream": 0,
+      "pricedButUnparsed": 81,
+      "unrecognizedKeys": [
+        "video_duration_pricing",
+        "image",
+        "image_dimension_quality_pricing",
+        "video_token_pricing",
+        "transcription_option_pricing",
+        "speech_output_cost_per_second",
+        "realtime_session_duration_cost_per_second",
+        "web_search",
+        "request",
+        "realtime_client_message_cost"
+      ]
+    },
+    {
+      "name": "NVIDIA NIM",
+      "url": "https://integrate.api.nvidia.com/v1/models",
+      "ms": 127,
+      "level": "NO",
+      "verdict": "免登录清单里没有任何价格字段",
+      "total": 33,
+      "listShape": true,
+      "inputPriced": 0,
+      "anyPriced": 0,
+      "hasPricing": 0,
+      "cache": 0,
+      "currency": 0,
+      "upstream": 0,
+      "pricedButUnparsed": 0,
+      "unrecognizedKeys": []
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://api.openai.com/v1/models",
+      "ms": 66,
+      "level": "AUTH",
+      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://api.deepseek.com/models",
+      "ms": 407,
+      "level": "AUTH",
+      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+    },
+    {
+      "name": "SiliconFlow 硅基流动",
+      "url": "https://api.siliconflow.cn/v1/models",
+      "ms": 1272,
+      "level": "AUTH",
+      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+    },
+    {
+      "name": "Alibaba DashScope 百炼",
+      "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/models",
+      "ms": 1212,
+      "level": "AUTH",
+      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+    },
+    {
+      "name": "Volcengine Ark 火山方舟",
+      "url": "https://ark.cn-beijing.volces.com/api/v3/models",
+      "ms": 253,
+      "level": "ERR",
+      "verdict": "不可判：fetch failed"
+    },
+    {
+      "name": "Zhipu 智谱",
+      "url": "https://open.bigmodel.cn/api/paas/v4/models",
+      "ms": 742,
+      "level": "AUTH",
+      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+    },
+    {
+      "name": "MiniMax",
+      "url": "https://api.minimax.chat/v1/models",
+      "ms": 1324,
+      "level": "AUTH",
+      "verdict": "需要 key 才能读清单（HTTP 401）——对\"免登录可见价格\"这个问题，这就是否"
+    }
+  ]
+}
